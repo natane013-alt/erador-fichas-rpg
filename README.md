@@ -1,1 +1,1 @@
-# erador-fichas-rpg
+# Gerador-fichas-rpg
